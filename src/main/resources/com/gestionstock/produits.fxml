@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.VBox?>
 
 <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="560.0" prefWidth="600.0" spacing="15.0"
-      xmlns="http://javafx.com/javafx/26"
+      xmlns="http://javafx.com/javafx/21"
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="com.gestionstock.controller.ProduitController"
 >
@@ -17,7 +17,7 @@
         <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
             <children>
                 <TextField fx:id="champRecherche" onKeyReleased="#rechercherProduits" prefWidth="300.0" promptText="Recheche" />
-                <Button mnemonicParsing="false" prefWidth="90.0" styleClass="btn-primaire" text="Ajouter" />
+                <Button fx:id="boutonAjouter" mnemonicParsing="false" prefHeight="90.0" styleClass="btn-primaire" text="Ajouter" onAction="#ouvrirDialogueAjout" />
                 <Button fx:id="boutonSupprimer" mnemonicParsing="false" onAction="#supprimerProduit" prefWidth="90.0" text="Supprimer" />
             </children>
         </HBox>
